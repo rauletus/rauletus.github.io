@@ -289,42 +289,44 @@ Ce projet constituera une extension de la ligne miniZéro en permettant une acti
 
 
 
-## Un nouveau réseau : la banlieue Ouest parisienne (1995)
+## La ligne 00 (2026) {#zerozero}
+
+Un nouveau réseau : la banlieue Ouest parisienne (1995).
 
 Dans la continuité de mes précédents réseaux et de ma réflexion autour de **l’exploitation ferroviaire ludique**, ce nouveau projet à l'échelle HO (1/87) a été conçu dès l'origine comme un véritable terrain de jeu interactif. L'objectif reste le même : faire le pont entre le modélisme ferroviaire traditionnel et la simulation numérique, où chaque circulation répond à une logique d'exploitation réaliste.
 
 ---
 
-### Le thème et l'atmosphère : cap sur Paris Saint-Lazare
+### Banlieue Paris Saint-Lazare
 
 Le décor plante son cadre dans la **banlieue Ouest parisienne au milieu des années 1990**, le long de l'axe historique menant vers la gare de **Paris Saint-Lazare**[cite: 1]. Cette époque charnière permet de faire cohabiter un trafic voyageurs de banlieue dense et une desserte marchandises locale encore très active.
 
-* **L'époque :** Année 1995, idéale pour l'ambiance SNCF de la fin du XXe siècle[cite: 1].
-* **Le matériel :** Rames de banlieue (comme les rames à deux niveaux VB2N tractées par des BB 17000) et convois de fret composés de wagons courts (couverts, plats, citernes, tombereaux)[cite: 1, 4].
+* **L'époque :** Année 1995, idéale pour l'ambiance SNCF de la fin du XXe siècle.
+* **Le matériel :** Rames de banlieue (comme les rames à deux niveaux VB2N tractées par des BB 17000) et convois de fret composés de wagons courts (couverts, plats, citernes, tombereaux).
 
 ---
 
-### Architecture et scénographie du réseau
+### Architecture et scénographie
 
-Installé sur un plateau plat de **210 cm × 135 cm**, le tracé repose sur un **double ovale** (deux voies en boucle concentriques) permettant de simuler simultanément le trafic dans les deux sens : de Paris vers la province, et de la province vers Paris[cite: 1]. Le rayon de courbure a été volontairement fixé à **60 cm** afin de garantir une excellente qualité de roulement et une présentation visuelle fluide[cite: 1].
+Installé sur un plateau plat de **210 cm × 135 cm**, le tracé repose sur un **double ovale** (deux voies en boucle concentriques) permettant de simuler simultanément le trafic dans les deux sens : de Paris vers la province, et de la province vers Paris[cite: 1]. Le rayon de courbure a été volontairement fixé à **60 cm** afin de garantir une excellente qualité de roulement et une présentation visuelle fluide.
 
-Pour multiplier les perspectives dans un espace compact, le réseau est structuré autour d'un **diviseur scénique central** longitudinal qui sépare le plateau en deux univers distincts, reliés visuellement et physiquement par une avancée en **demi-lune** située côté spectateurs[cite: 1] :
+Pour multiplier les perspectives dans un espace compact, le réseau est structuré autour d'un **diviseur scénique central** longitudinal qui sépare le plateau en deux univers distincts, reliés visuellement et physiquement par une avancée en **demi-lune** située côté spectateurs :
 
-1. **La demi-lune (premier plan) :** Véritable vitrine du réseau dès l'entrée dans la pièce, elle représente une section de pleine voie qui assure la transition entre le monde urbain et le tissu industriel[cite: 1].
-2. **Le côté gauche — La gare de banlieue :** Évocation d'une ville de la proche couronne avec ses immeubles anciens de style 1900, sa grande rue commerçante et sa passerelle métallique enjambant les quais[cite: 1].
-3. **Le côté droit — La zone industrielle :** Inspirée des embranchements de la région de Nanterre, elle regroupe plusieurs usines de grande hauteur (notées `EP#`) desservies par le rail[cite: 1].
-4. **L'arrière-plan — La Défense :** À l'opposé de la demi-lune, le fond de décor figurant les tours de La Défense vues depuis l'Ouest ferme la perspective et donne toute sa verticalité à l'ensemble, les voies passant directement sous les ouvrages[cite: 1].
+1. **La demi-lune (premier plan) :** Véritable vitrine du réseau dès l'entrée dans la pièce, elle représente une section de pleine voie qui assure la transition entre le monde urbain et le tissu industriel.
+2. **Le côté gauche — La gare de banlieue :** Évocation d'une ville de la proche couronne avec ses immeubles anciens de style 1900, sa grande rue commerçante et sa passerelle métallique enjambant les quais.
+3. **Le côté droit — La zone industrielle :** Inspirée des embranchements de la région de Nanterre, elle regroupe plusieurs usines de grande hauteur desservies par le rail.
+4. **L'arrière-plan — La Défense :** À l'opposé de la demi-lune, le fond de décor figurant les tours de La Défense vues depuis l'Ouest ferme la perspective et donne toute sa verticalité à l'ensemble, les voies passant directement sous les ouvrages.
 
 *(Emplacement : vue d'ensemble ou plan du réseau)*
 
 ---
 
-### L'exploitation : quand le logiciel démultiplie le décor
+### Exploitation et simulation
 
-La véritable originalité de ce réseau réside dans son couplage avec le **logiciel de simulation** que je développe[cite: 1, 2]. Plutôt que de figer le décor dans une seule identité géographique, la maquette devient un décor « caméléon » qui s'adapte aux scénarios joués sur smartphone[cite: 1, 2] :
+La véritable originalité de ce réseau réside dans son couplage avec le **logiciel de simulation** que je développe. Plutôt que de figer le décor dans une seule identité géographique, la maquette devient un décor « caméléon » qui s'adapte aux scénarios joués sur smartphone :
 
-* **Une gare physique, plusieurs gares virtuelles :** La maquette de la gare (basée sur le modèle classique *Neuvy* de Jouef) incarne tour à tour différentes gares de la ligne selon l'avancement du scénario : **Houilles – Carrières-sur-Seine, Sartrouville, Maisons-Laffitte ou encore Poissy**[cite: 1, 3]. Le joueur visualise sa progression sur son écran tandis que son train physique marque l'arrêt en gare.
-* **Des manœuvres fret scénarisées :** Côté zone industrielle, les multiples embranchements particuliers (`EP#`) servent de support à des missions de desserte locale[cite: 1]. Guidé par sa **Fiche Train**, le conducteur doit acheminer, déposer ou collecter des wagons d'une usine à l'autre en utilisant les boucles du réseau comme autant de kilomètres parcourus sur la ligne[cite: 1, 5].
-* **La conduite sous contrainte :** Comme sur mes précédents projets, le plaisir du jeu repose sur le respect de la signalisation, des limitations de vitesse propres à chaque convoi et d'une grille horaire accélérée[cite: 2, 5].
+* **Une gare physique, plusieurs gares virtuelles :** La maquette de la gare incarne tour à tour différentes gares de la ligne selon l'avancement du scénario, par exemple : **Houilles – Carrières-sur-Seine, Sartrouville, Maisons-Laffitte ou encore Poissy**. Le joueur visualise sa progression sur son écran tandis que son train physique marque l'arrêt en gare.
+* **Des manœuvres fret scénarisées :** Côté zone industrielle, les multiples embranchements particuliers servent de support à des missions de desserte locale. Guidé par sa **Fiche Train**, le conducteur doit acheminer, déposer ou collecter des wagons d'une usine à l'autre en utilisant les boucles du réseau comme autant de kilomètres parcourus sur la ligne et au delà.
+* **La conduite sous contrainte :** Comme sur mes précédents projets, le plaisir du jeu repose sur le respect de la signalisation, des limitations de vitesse propres à chaque convoi et d'une grille horaire accélérée.
 
 *(Emplacement : capture d'écran de l'interface de jeu / Fiche Train et photo de la zone industrielle ou de la gare)*
