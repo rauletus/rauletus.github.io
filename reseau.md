@@ -297,9 +297,9 @@ Dans la continuité de mes précédents réseaux et de ma réflexion autour de *
 
 ---
 
-### Banlieue Paris Saint-Lazare
+### Banlieue Ouest
 
-Le décor plante son cadre dans la **banlieue Ouest parisienne au milieu des années 1990**, le long de l'axe historique menant vers la gare de **Paris Saint-Lazare**[cite: 1]. Cette époque charnière permet de faire cohabiter un trafic voyageurs de banlieue dense et une desserte marchandises locale encore très active.
+Le décor plante son cadre dans la **banlieue Ouest parisienne au milieu des années 1990**, le long de l'axe historique menant vers la gare de **Paris Saint-Lazare**. Cette époque charnière permet de faire cohabiter un trafic voyageurs de banlieue dense et une desserte marchandises locale encore très active.
 
 * **L'époque :** Année 1995, idéale pour l'ambiance SNCF de la fin du XXe siècle.
 * **Le matériel :** Rames de banlieue (comme les rames à deux niveaux VB2N tractées par des BB 17000) et convois de fret composés de wagons courts (couverts, plats, citernes, tombereaux).
@@ -308,7 +308,7 @@ Le décor plante son cadre dans la **banlieue Ouest parisienne au milieu des ann
 
 ### Architecture et scénographie
 
-Installé sur un plateau plat de **210 cm × 135 cm**, le tracé repose sur un **double ovale** (deux voies en boucle concentriques) permettant de simuler simultanément le trafic dans les deux sens : de Paris vers la province, et de la province vers Paris[cite: 1]. Le rayon de courbure a été volontairement fixé à **60 cm** afin de garantir une excellente qualité de roulement et une présentation visuelle fluide.
+Installé sur un plateau plat de **210 cm × 135 cm**, le tracé repose sur un **double ovale** (deux voies en boucle concentriques) permettant de simuler simultanément le trafic dans les deux sens : de Paris vers la province, et de la province vers Paris. Le rayon de courbure a été volontairement fixé à **60 cm** afin de garantir une excellente qualité de roulement et une présentation visuelle fluide.
 
 Pour multiplier les perspectives dans un espace compact, le réseau est structuré autour d'un **diviseur scénique central** longitudinal qui sépare le plateau en deux univers distincts, reliés visuellement et physiquement par une avancée en **demi-lune** située côté spectateurs :
 
