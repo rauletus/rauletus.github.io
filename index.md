@@ -70,7 +70,7 @@ C'est parti.
 [règles générales](/reglement#regles_generales), [instructions techniques](/reglement/#instructions_techniques)
 
 **[Réseaux](/reseau)**  
-[ligne Zéro](/reseau/#zero), [ligne miniZéro](/reseau/#minizero), [ligne 1](/reseau/#un)
+[ligne Zéro](/reseau/#zero), [ligne miniZéro](/reseau/#minizero), [ligne 00 ! NEW](/reseau/#zerozero)
 
 **[Photos](/photos)**  
 [chronologie](/photos)
